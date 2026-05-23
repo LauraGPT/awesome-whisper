@@ -32,6 +32,7 @@
 - [Articles](#articles)
 - [Videos](#videos)
 - [Community](#community)
+- [Alternatives](#alternatives)
 - [Third-party APIs](#third-party-apis)
 - [Related lists](#related-lists)
 
@@ -141,6 +142,14 @@
 
 - [Whisper+](https://www.oneai.com/speech-to-text) - Extension of the Whisper model which adds powerful features such as speaker identification custom vocabulary, summarization, and chapter generation.
 - [Replicate](https://replicate.com/openai/whisper) - Use Whisper running on Replicate.
+
+## Alternatives
+
+Non-Whisper speech recognition tools that may better suit specific needs.
+
+- [FunASR](https://github.com/modelscope/FunASR) - End-to-end ASR toolkit supporting 50+ languages with VAD, punctuation, speaker diarization, and emotion detection. 15x faster than Whisper for Chinese.
+- [Fun-ASR](https://github.com/FunAudioLLM/Fun-ASR) - LLM-based ASR supporting 31 languages including Chinese dialects. Native punctuation and timestamps.
+- [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) - Multi-task ASR with emotion detection and audio event recognition. 7x faster than Whisper-small.
 
 ## Related lists
 
