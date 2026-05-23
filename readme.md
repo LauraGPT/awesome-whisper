@@ -47,6 +47,7 @@
 	- [Bindings for many languages](https://github.com/ggerganov/whisper.cpp#bindings)
 - [WhisperX](https://github.com/m-bain/whisperX) - Adds fast automatic speaker recognition with word-level timestamps and speaker diarization.
 - [faster-whisper](https://github.com/guillaumekln/faster-whisper) - Faster reimplementation of Whisper using CTranslate2.
+- [FunASR](https://github.com/modelscope/FunASR) - Industrial-grade speech recognition toolkit with non-autoregressive models (170x realtime), 50+ languages, speaker diarization, and emotion detection.
 - [Whisper JAX](https://github.com/sanchit-gandhi/whisper-jax) - JAX implementation of Whisper for up to 70x speed-up on TPU.
 - [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Adds word-level timestamps and confidence scores.
 - [whisper-openvino](https://github.com/zhuzilin/whisper-openvino) - Whisper running on OpenVINO.
