@@ -146,3 +146,4 @@
 ## Related lists
 
 - [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) - ChatGPT resources.
+- [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) - Non-autoregressive speech recognition model. 5x faster than Whisper with emotion detection and 50+ languages.
